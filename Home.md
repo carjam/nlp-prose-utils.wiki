@@ -5,3 +5,4 @@ The project is intended to offer a number of tools to assist English language au
 * Hashtag suggestions
 * A rough summary of the contents
 * Various statistics such as word count, syllable count
+* Lexical diversity measures and synonym recommendation
